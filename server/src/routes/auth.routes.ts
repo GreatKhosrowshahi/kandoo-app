@@ -1,11 +1,13 @@
 import { Router } from 'express';
-import { sendOTP, verifyOTP, register, getMe } from '../controllers/auth.controller.js';
+import { sendOTP, verifyOTP, firebaseLogin, register, getMe } from '../controllers/auth.controller.js';
 import { protect } from '../middleware/auth.js';
+import { otpLimiter, authLimiter } from '../middleware/rateLimiter.js';
 
 const router = Router();
 
-router.post('/send-otp', sendOTP);
-router.post('/verify-otp', verifyOTP);
+router.post('/send-otp', otpLimiter, sendOTP);
+router.post('/verify-otp', authLimiter, verifyOTP);
+router.post('/firebase-login', authLimiter, firebaseLogin);
 router.post('/register', register);
 router.get('/me', protect, getMe);
 
