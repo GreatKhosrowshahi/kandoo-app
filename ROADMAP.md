@@ -209,10 +209,10 @@
 
 ## 📞 ارتباط با تیم
 
-- **Email**: dev@kandoo.app
-- **GitHub**: [github.com/kandoo-app](https://github.com)
-- **Telegram**: @kandoo_dev
-- **Discord**: [discord.gg/kandoo](https://discord.gg)
+- **Email**: info@ninelab.ir
+- **Website**: [www.ninelab.ir](https://www.ninelab.ir)
+- **GitHub**: [github.com/GreatKhosrowshahi/kandoo-app](https://github.com/GreatKhosrowshahi/kandoo-app)
+- **Telegram**: [@ninelab_support](https://t.me/ninelab_support)
 
 ---
 

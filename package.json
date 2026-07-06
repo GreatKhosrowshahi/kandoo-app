@@ -2,6 +2,27 @@
   "name": "kandoo-app",
   "private": true,
   "version": "1.0.0",
+  "description": "سیستم مدیریت هوشمند ساختمان",
+  "author": {
+    "name": "Yazdan Astaraki",
+    "email": "info@ninelab.ir",
+    "url": "https://www.ninelab.ir"
+  },
+  "contributors": [
+    {
+      "name": "Nine Engineering Studio",
+      "url": "https://www.ninelab.ir"
+    }
+  ],
+  "homepage": "https://www.ninelab.ir",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/GreatKhosrowshahi/kandoo-app.git"
+  },
+  "bugs": {
+    "url": "https://github.com/GreatKhosrowshahi/kandoo-app/issues",
+    "email": "info@ninelab.ir"
+  },
   "type": "module",
   "scripts": {
     "dev": "vite",

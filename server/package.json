@@ -4,6 +4,26 @@
   "description": "Backend API for Kandoo Building Management System",
   "main": "dist/index.js",
   "type": "module",
+  "author": {
+    "name": "Yazdan Astaraki",
+    "email": "info@ninelab.ir",
+    "url": "https://www.ninelab.ir"
+  },
+  "contributors": [
+    {
+      "name": "Nine Engineering Studio",
+      "url": "https://www.ninelab.ir"
+    }
+  ],
+  "homepage": "https://www.ninelab.ir",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/GreatKhosrowshahi/kandoo-app.git"
+  },
+  "bugs": {
+    "url": "https://github.com/GreatKhosrowshahi/kandoo-app/issues",
+    "email": "info@ninelab.ir"
+  },
   "scripts": {
     "dev": "tsx watch src/index.ts",
     "build": "tsc",

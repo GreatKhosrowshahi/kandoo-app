@@ -434,10 +434,10 @@ npm run test
 
 اگر سوالی دارید:
 
-1. چک کنید [GitHub Discussions](https://github.com/your-repo/kandoo-app/discussions)
+1. چک کنید [GitHub Discussions](https://github.com/GreatKhosrowshahi/kandoo-app/discussions)
 2. Issue با برچسب `question` ایجاد کنید
-3. به Discord ما بپیوندید: [discord.gg/kandoo](https://discord.gg)
-4. ایمیل: dev@kandoo.app
+3. ایمیل: info@ninelab.ir
+4. تلگرام: [@ninelab_support](https://t.me/ninelab_support)
 
 ---
 

@@ -238,8 +238,10 @@ cd android
 ## 📞 کمک و پشتیبانی
 
 - 📖 مستندات کامل: [docs/](./docs/)
-- 🐛 گزارش باگ: [GitHub Issues](https://github.com/your-repo/kandoo-app/issues)
-- ❓ سوالات: [GitHub Discussions](https://github.com/your-repo/kandoo-app/discussions)
+- 🐛 گزارش باگ: [GitHub Issues](https://github.com/GreatKhosrowshahi/kandoo-app/issues)
+- ❓ سوالات: [GitHub Discussions](https://github.com/GreatKhosrowshahi/kandoo-app/discussions)
+- 🌐 وبسایت: [www.ninelab.ir](https://www.ninelab.ir)
+- 📧 ایمیل: [info@ninelab.ir](mailto:info@ninelab.ir)
 
 ---
 

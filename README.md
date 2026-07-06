@@ -216,7 +216,14 @@ netlify deploy --prod
 
 ## 📞 پشتیبانی
 
-برای گزارش باگ‌ها و درخواست ویژگی‌های جدید، از [GitHub Issues](https://github.com/your-repo/kandoo-app/issues) استفاده کنید.
+برای گزارش باگ‌ها و درخواست ویژگی‌های جدید، از [GitHub Issues](https://github.com/GreatKhosrowshahi/kandoo-app/issues) استفاده کنید.
+
+**استودیو مهندسی نه (Nine Engineering Studio)**
+
+- 🌐 وبسایت: [www.ninelab.ir](https://www.ninelab.ir)
+- 📧 ایمیل: [info@ninelab.ir](mailto:info@ninelab.ir)
+- 💼 توسعه‌دهنده: Yazdan Astaraki
+- 📱 تلگرام: [@ninelab_support](https://t.me/ninelab_support)
 
 ---
 
