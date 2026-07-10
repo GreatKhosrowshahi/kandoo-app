@@ -1,44 +1,15 @@
 {
-  "name": "kandoo-app",
+  "name": "shadcn-ui-template",
   "private": true,
-  "version": "1.0.0",
-  "description": "سیستم مدیریت هوشمند ساختمان",
-  "author": {
-    "name": "Yazdan Astaraki",
-    "email": "info@ninelab.ir",
-    "url": "https://www.ninelab.ir"
-  },
-  "contributors": [
-    {
-      "name": "Nine Engineering Studio",
-      "url": "https://www.ninelab.ir"
-    }
-  ],
-  "homepage": "https://www.ninelab.ir",
-  "repository": {
-    "type": "git",
-    "url": "https://github.com/GreatKhosrowshahi/kandoo-app.git"
-  },
-  "bugs": {
-    "url": "https://github.com/GreatKhosrowshahi/kandoo-app/issues",
-    "email": "info@ninelab.ir"
-  },
+  "version": "0.0.1",
   "type": "module",
   "scripts": {
     "dev": "vite",
     "build": "tsc -b && vite build",
     "typecheck": "tsc --noEmit",
-    "preview": "vite preview",
-    "android:add": "npx cap add android",
-    "android:sync": "npm run build && npx cap sync android",
-    "android:open": "npx cap open android",
-    "android:build": "npm run build && npx cap sync android && cd android && .\\gradlew assembleRelease",
-    "ios:add": "npx cap add ios",
-    "ios:sync": "npm run build && npx cap sync ios",
-    "ios:open": "npx cap open ios"
+    "preview": "vite preview"
   },
   "dependencies": {
-    "axios": "^1.7.9",
     "@fontsource-variable/vazirmatn": "^5.2.8",
     "@hookform/resolvers": "^5.2.2",
     "@tailwindcss/vite": "^4.2.1",
@@ -67,10 +38,6 @@
     "zustand": "^5.0.14"
   },
   "devDependencies": {
-    "@capacitor/android": "^6.2.0",
-    "@capacitor/cli": "^6.2.0",
-    "@capacitor/core": "^6.2.0",
-    "@capacitor/ios": "^6.2.0",
     "@types/node": "^24.12.0",
     "@types/react": "^19.2.14",
     "@types/react-dom": "^19.2.3",
